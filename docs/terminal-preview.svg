@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">InCollege terminal preview</title>
+  <desc id="description">A dark terminal showing the InCollege main menu</desc>
+  <rect width="960" height="500" rx="18" fill="#111827"/>
+  <rect x="24" y="24" width="912" height="452" rx="10" fill="#0b1220" stroke="#374151"/>
+  <circle cx="54" cy="50" r="7" fill="#ef4444"/>
+  <circle cx="78" cy="50" r="7" fill="#f59e0b"/>
+  <circle cx="102" cy="50" r="7" fill="#22c55e"/>
+  <text x="128" y="56" fill="#9ca3af" font-family="monospace" font-size="16">incollege | interactive mode</text>
+  <g font-family="monospace" font-size="19">
+    <text x="80" y="110" fill="#22d3ee">========================================================================</text>
+    <text x="310" y="142" fill="#22d3ee">Welcome to InCollege</text>
+    <text x="80" y="174" fill="#22d3ee">========================================================================</text>
+    <text x="80" y="222" fill="#e5e7eb">1. Log In</text>
+    <text x="80" y="254" fill="#e5e7eb">2. Create New Account</text>
+    <text x="80" y="286" fill="#e5e7eb">9. Exit</text>
+    <text x="80" y="326" fill="#9ca3af">------------------------------------------------------------------------</text>
+    <text x="80" y="370" fill="#f9fafb">Enter your choice: </text>
+    <text x="290" y="370" fill="#22c55e">2</text>
+    <text x="80" y="420" fill="#22d3ee">========================================================================</text>
+    <text x="295" y="452" fill="#22d3ee">Create New Account</text>
+  </g>
+</svg>

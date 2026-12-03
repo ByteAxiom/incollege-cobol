@@ -1,0 +1,22 @@
+# build output
+incollege
+*.exe
+*.o
+*.obj
+
+# output logs
+out/*
+!out/.gitkeep
+out/*.txt
+
+# OS junk
+.DS_Store
+
+# Compiled binary
+incollege
+
+# Docker
+*.log
+
+test/test1/actual/
+test/Test9/Actual/
